@@ -1,6 +1,6 @@
 # Zhiyuan Reads — Curated AI, Engineering & Strategy Essays
 
-> A living, multilingual reading archive of **126 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
+> A living, multilingual reading archive of **128 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
 
 **Read Online (9 Languages):** [English](https://read.886366.xyz/) · [简体中文](https://read.886366.xyz/zh-cn/) · [繁體中文](https://read.886366.xyz/zh-tw/) · [日本語](https://read.886366.xyz/ja/) · [Español](https://read.886366.xyz/es/) · [한국어](https://read.886366.xyz/ko/) · [Português](https://read.886366.xyz/pt-br/) · [Deutsch](https://read.886366.xyz/de/) · [Français](https://read.886366.xyz/fr/) · [RSS](https://read.886366.xyz/rss.xml)
 
@@ -10,6 +10,8 @@
 
 | Date | Essay | Author | Topic | Read |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **[How to Get 1M Instagram Followers in 4 Months with Claude (Full Course)](https://read.886366.xyz/en/articles/1m-instagram-followers-claude-course/)** | Nic Mauro | 内容增长 | [EN](https://read.886366.xyz/en/articles/1m-instagram-followers-claude-course/) · [简中](https://read.886366.xyz/articles/1m-instagram-followers-claude-course/) · [日本語](https://read.886366.xyz/ja/articles/1m-instagram-followers-claude-course/) |
+| 2026-12-27 | **[A Golden Age for the Living](https://read.886366.xyz/en/articles/golden-age-for-the-living/)** | Satya Nadella | AI Business | [EN](https://read.886366.xyz/en/articles/golden-age-for-the-living/) · [简中](https://read.886366.xyz/articles/golden-age-for-the-living/) · [日本語](https://read.886366.xyz/ja/articles/golden-age-for-the-living/) |
 | 2026-12-26 | **[How to hand Claude Code bigger work](https://read.886366.xyz/en/articles/hand-claude-code-bigger-work/)** | Addy Osmani | AI 实操 | [EN](https://read.886366.xyz/en/articles/hand-claude-code-bigger-work/) · [简中](https://read.886366.xyz/articles/hand-claude-code-bigger-work/) · [日本語](https://read.886366.xyz/ja/articles/hand-claude-code-bigger-work/) |
 | 2026-12-27 | **[From Billionaire, To Broke](https://read.886366.xyz/en/articles/from-billionaire-to-broke/)** | Andrew Wilkinson | Digital Business | [EN](https://read.886366.xyz/en/articles/from-billionaire-to-broke/) · [简中](https://read.886366.xyz/articles/from-billionaire-to-broke/) · [日本語](https://read.886366.xyz/ja/articles/from-billionaire-to-broke/) |
 | 2026-12-26 | **[Open-Sourcing My Kling 4.5 Anime Director Skill (kling45-anime-director)](https://read.886366.xyz/en/articles/kling45-anime-director-skill/)** | 南鸢 nuyoah | AI 实操 | [EN](https://read.886366.xyz/en/articles/kling45-anime-director-skill/) · [简中](https://read.886366.xyz/articles/kling45-anime-director-skill/) · [日本語](https://read.886366.xyz/ja/articles/kling45-anime-director-skill/) |
@@ -28,8 +30,6 @@
 | 2026-12-23 | **[How to Articulate Your Thoughts Like the Top 0.01%](https://read.886366.xyz/en/articles/how-to-articulate-thoughts/)** | Michael Hewitt \| Command a Room | Personal Growth | [EN](https://read.886366.xyz/en/articles/how-to-articulate-thoughts/) · [简中](https://read.886366.xyz/articles/how-to-articulate-thoughts/) · [日本語](https://read.886366.xyz/ja/articles/how-to-articulate-thoughts/) |
 | 2026-12-23 | **[70 of our most helpful tips and prompts of 2026](https://read.886366.xyz/en/articles/google-70-tips-prompts-2026/)** | News from Google | AI Workflows | [EN](https://read.886366.xyz/en/articles/google-70-tips-prompts-2026/) · [简中](https://read.886366.xyz/articles/google-70-tips-prompts-2026/) · [日本語](https://read.886366.xyz/ja/articles/google-70-tips-prompts-2026/) |
 | 2026-12-23 | **[A Prompt I Used for 20 Days: Let AI Proactively Break Your Cognitive Blind Spots Every Day](https://read.886366.xyz/en/articles/daily-prompt-break-cognitive-blind-spots/)** | 数字生命卡兹克 | AI 学习法 | [EN](https://read.886366.xyz/en/articles/daily-prompt-break-cognitive-blind-spots/) · [简中](https://read.886366.xyz/articles/daily-prompt-break-cognitive-blind-spots/) · [日本語](https://read.886366.xyz/ja/articles/daily-prompt-break-cognitive-blind-spots/) |
-| 2026-12-16 | **[I burned $1,000 on an Astra game in one night. It sucked. The 13M-view guy fixed it (copy this)](https://read.886366.xyz/en/articles/astra-game-vibe-coding-7-tips/)** | PJ Ace | AI 游戏开发 | [EN](https://read.886366.xyz/en/articles/astra-game-vibe-coding-7-tips/) · [简中](https://read.886366.xyz/articles/astra-game-vibe-coding-7-tips/) · [日本語](https://read.886366.xyz/ja/articles/astra-game-vibe-coding-7-tips/) |
-| 2026-12-19 | **[AI Realism using Muse 2 (FULL GUIDE)](https://read.886366.xyz/en/articles/muse-2-ai-video-realism-guide/)** | Billel | AI Video | [EN](https://read.886366.xyz/en/articles/muse-2-ai-video-realism-guide/) · [简中](https://read.886366.xyz/articles/muse-2-ai-video-realism-guide/) · [日本語](https://read.886366.xyz/ja/articles/muse-2-ai-video-realism-guide/) |
 
 ---
 
@@ -89,8 +89,9 @@
 - **[UI Continuity & Animation Optimization Guide for Desktop, Web, and iOS](https://read.886366.xyz/en/articles/app-animation-continuity-guide/)** — *雷电芽衣* (2026-12-02) — Grounded in principles of continuous transitions, this UI animation specification breaks down refactoring boundaries, eight transition patterns, rende…
 - **[How the Claude Code team does code review](https://read.886366.xyz/en/articles/claude-code-review/)** — *Addy Osmani* (2026-10-26) — Addy Osmani breaks down the Claude Code team's layered code review pipeline: automating routine checks, routing human approvals by risk profile, conti…
 
-### AI Business (10)
+### AI Business (11)
 
+- **[A Golden Age for the Living](https://read.886366.xyz/en/articles/golden-age-for-the-living/)** — *Satya Nadella* (2026-12-27) — Drawing on historian Ada Palmer's study of the Renaissance, Satya Nadella reflects on the AI era: the age that gave posterity David and the Mona Lisa …
 - **[AI + Education: Nine Open-Source Building Blocks for Indie Founders](https://read.886366.xyz/en/articles/ai-education-open-source-opportunities/)** — *良子* (2026-12-26) — At the two ends of education—vocational reskilling and children's enrichment—solo founders and small teams can now stitch together open-source tools t…
 - **[Ways to make money with AI in 2027](https://read.886366.xyz/en/articles/ways-to-make-money-with-ai-2027/)** — *me* (2026-12-20) — A practical breakdown of 10 low-barrier ways to make money with AI in 2027—from AI meme pages, podcast clipping, UGC ad videos, local business website…
 - **[Stop Selling Software](https://read.886366.xyz/en/articles/stop-selling-software/)** — *Jacob Eiting* (2026-12-21) — Drawing on real 2026 app store data, RevenueCat co-founder Jacob Eiting shows what happens when AI agents slash coding costs by two to three orders of…
@@ -159,6 +160,12 @@
 - **[Understanding is Memory in Disguise](https://read.886366.xyz/en/articles/understanding-is-memory-in-disguise/)** — *Scott H Young* (2026-12-01) — Drawing on cognitive load theory and chess chunking research, Scott H. Young argues that memorization is not the opposite of understanding, but its pr…
 - **[Learn Anything So Fast People Think You’re Cheating](https://read.886366.xyz/en/articles/learn-faster-with-feedback/)** — *msclz* (2026-11-29) — Through firsthand lessons from language learning, combat sports, and reselling clothes, the author makes the case for real-world attempts paired with …
 
+### 内容增长 (3)
+
+- **[How to Get 1M Instagram Followers in 4 Months with Claude (Full Course)](https://read.886366.xyz/en/articles/1m-instagram-followers-claude-course/)** — *Nic Mauro* (2026-12-23) — Nic Mauro breaks down Robert McKeaveney's playbook for going from 3 to 1M Instagram followers in 4 months: from pro-level scrolling and viral format d…
+- **[3 Hours Distilled: The Viral Video Playbook from MrBeast's Behind-the-Scenes Strategist](https://read.886366.xyz/en/articles/paddy-galloway-youtube-playbook/)** — *Yihui* (2026-12-21) — A breakdown of 8 core frameworks from top YouTube growth strategist Paddy Galloway's 3-hour deep-dive interview—from the CCN audience model, finding v…
+- **[The Complete Xiaohongshu Account Growth Guide: How to Consistently Create Viral Posts](https://read.886366.xyz/en/articles/xiaohongshu-viral-growth-guide/)** — *Yooee* (2026-12-24) — Yooee (@Yooeec3) breaks down a battle-tested playbook for growing an AI account on Xiaohongshu: shifting from showing off to genuinely helping readers…
+
 ### AI Writing (3)
 
 - **[How Ordinary People Make Money Writing Novels with AI: From Zero to Monetization](https://read.886366.xyz/en/articles/ai-novel-writing-monetization/)** — *油条* (2026-12-12) — Youtiao (@youtiao99) breaks down the end-to-end playbook for launching and monetizing AI-written web novels from scratch: comparing 13 submission plat…
@@ -176,11 +183,6 @@
 - **[AI and Cryptography: "The End" of Crypto or An Opportunity?](https://read.886366.xyz/en/articles/ai-and-cryptography/)** — *The Kobeissi Letter* (2026-12-03) — Full translation of The Kobeissi Letter (@KobeissiLetter): After U.S. government warnings on AI breakthroughs in mathematics and an urgent push toward…
 - **[You Only Need to Get Rich Once: The One-Page Wealth Playbook](https://read.886366.xyz/en/articles/you-only-need-to-get-rich-once/)** — *蛋黄堡（译自 Noah）* (2026-12-10) — Translated by Egg Yolk Burger from Noah's (@antibearthesis) viral essay on wealth: instead of predicting market swings, redefine wealth in "months of …
 - **[How to master the game of money](https://read.886366.xyz/en/articles/master-the-game-of-money/)** — *Noah* (2026-12-08) — Full translation of Noah's in-depth essay: stop trying to forecast the market and start measuring wealth by "how many months you can afford to say no.…
-
-### 内容增长 (2)
-
-- **[3 Hours Distilled: The Viral Video Playbook from MrBeast's Behind-the-Scenes Strategist](https://read.886366.xyz/en/articles/paddy-galloway-youtube-playbook/)** — *Yihui* (2026-12-21) — A breakdown of 8 core frameworks from top YouTube growth strategist Paddy Galloway's 3-hour deep-dive interview—from the CCN audience model, finding v…
-- **[The Complete Xiaohongshu Account Growth Guide: How to Consistently Create Viral Posts](https://read.886366.xyz/en/articles/xiaohongshu-viral-growth-guide/)** — *Yooee* (2026-12-24) — Yooee (@Yooeec3) breaks down a battle-tested playbook for growing an AI account on Xiaohongshu: shifting from showing off to genuinely helping readers…
 
 ### AI 学习法 (2)
 
