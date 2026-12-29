@@ -1,6 +1,6 @@
 # Zhiyuan Reads — Curated AI, Engineering & Strategy Essays
 
-> A living, multilingual reading archive of **128 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
+> A living, multilingual reading archive of **130 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
 
 **Read Online (9 Languages):** [English](https://read.886366.xyz/) · [简体中文](https://read.886366.xyz/zh-cn/) · [繁體中文](https://read.886366.xyz/zh-tw/) · [日本語](https://read.886366.xyz/ja/) · [Español](https://read.886366.xyz/es/) · [한국어](https://read.886366.xyz/ko/) · [Português](https://read.886366.xyz/pt-br/) · [Deutsch](https://read.886366.xyz/de/) · [Français](https://read.886366.xyz/fr/) · [RSS](https://read.886366.xyz/rss.xml)
 
@@ -10,6 +10,8 @@
 
 | Date | Essay | Author | Topic | Read |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-28 | **[How to Build a 3D Model from Scratch Using GPT 6.3 Astra](https://read.886366.xyz/en/articles/gpt-6-3-astra-3d-modeling-guide/)** | 柴郡🔔｜Crypto+AI Plus | AI Workflows | [EN](https://read.886366.xyz/en/articles/gpt-6-3-astra-3d-modeling-guide/) · [简中](https://read.886366.xyz/articles/gpt-6-3-astra-3d-modeling-guide/) · [日本語](https://read.886366.xyz/ja/articles/gpt-6-3-astra-3d-modeling-guide/) |
+| 2026-12-25 | **[How My One-Person Business Made Over $1M Net Profit (7 Steps to Copy)](https://read.886366.xyz/en/articles/one-person-business-1m-profit/)** | 蛋黄堡 | Digital Business | [EN](https://read.886366.xyz/en/articles/one-person-business-1m-profit/) · [简中](https://read.886366.xyz/articles/one-person-business-1m-profit/) · [日本語](https://read.886366.xyz/ja/articles/one-person-business-1m-profit/) |
 | 2026-12-23 | **[How to Get 1M Instagram Followers in 4 Months with Claude (Full Course)](https://read.886366.xyz/en/articles/1m-instagram-followers-claude-course/)** | Nic Mauro | 内容增长 | [EN](https://read.886366.xyz/en/articles/1m-instagram-followers-claude-course/) · [简中](https://read.886366.xyz/articles/1m-instagram-followers-claude-course/) · [日本語](https://read.886366.xyz/ja/articles/1m-instagram-followers-claude-course/) |
 | 2026-12-27 | **[A Golden Age for the Living](https://read.886366.xyz/en/articles/golden-age-for-the-living/)** | Satya Nadella | AI Business | [EN](https://read.886366.xyz/en/articles/golden-age-for-the-living/) · [简中](https://read.886366.xyz/articles/golden-age-for-the-living/) · [日本語](https://read.886366.xyz/ja/articles/golden-age-for-the-living/) |
 | 2026-12-26 | **[How to hand Claude Code bigger work](https://read.886366.xyz/en/articles/hand-claude-code-bigger-work/)** | Addy Osmani | AI 实操 | [EN](https://read.886366.xyz/en/articles/hand-claude-code-bigger-work/) · [简中](https://read.886366.xyz/articles/hand-claude-code-bigger-work/) · [日本語](https://read.886366.xyz/ja/articles/hand-claude-code-bigger-work/) |
@@ -28,15 +30,14 @@
 | 2026-12-24 | **[The Complete Xiaohongshu Account Growth Guide: How to Consistently Create Viral Posts](https://read.886366.xyz/en/articles/xiaohongshu-viral-growth-guide/)** | Yooee | 内容增长 | [EN](https://read.886366.xyz/en/articles/xiaohongshu-viral-growth-guide/) · [简中](https://read.886366.xyz/articles/xiaohongshu-viral-growth-guide/) · [日本語](https://read.886366.xyz/ja/articles/xiaohongshu-viral-growth-guide/) |
 | 2026-12-23 | **[How I Used AI to Help My Kid Get Better Grades - Only 15 Minutes a Day (9 Prompts)](https://read.886366.xyz/en/articles/ai-tutor-kid-better-grades/)** | Antonio Margheriti | AI 学习法 | [EN](https://read.886366.xyz/en/articles/ai-tutor-kid-better-grades/) · [简中](https://read.886366.xyz/articles/ai-tutor-kid-better-grades/) · [日本語](https://read.886366.xyz/ja/articles/ai-tutor-kid-better-grades/) |
 | 2026-12-23 | **[How to Articulate Your Thoughts Like the Top 0.01%](https://read.886366.xyz/en/articles/how-to-articulate-thoughts/)** | Michael Hewitt \| Command a Room | Personal Growth | [EN](https://read.886366.xyz/en/articles/how-to-articulate-thoughts/) · [简中](https://read.886366.xyz/articles/how-to-articulate-thoughts/) · [日本語](https://read.886366.xyz/ja/articles/how-to-articulate-thoughts/) |
-| 2026-12-23 | **[70 of our most helpful tips and prompts of 2026](https://read.886366.xyz/en/articles/google-70-tips-prompts-2026/)** | News from Google | AI Workflows | [EN](https://read.886366.xyz/en/articles/google-70-tips-prompts-2026/) · [简中](https://read.886366.xyz/articles/google-70-tips-prompts-2026/) · [日本語](https://read.886366.xyz/ja/articles/google-70-tips-prompts-2026/) |
-| 2026-12-23 | **[A Prompt I Used for 20 Days: Let AI Proactively Break Your Cognitive Blind Spots Every Day](https://read.886366.xyz/en/articles/daily-prompt-break-cognitive-blind-spots/)** | 数字生命卡兹克 | AI 学习法 | [EN](https://read.886366.xyz/en/articles/daily-prompt-break-cognitive-blind-spots/) · [简中](https://read.886366.xyz/articles/daily-prompt-break-cognitive-blind-spots/) · [日本語](https://read.886366.xyz/ja/articles/daily-prompt-break-cognitive-blind-spots/) |
 
 ---
 
 ## Browse by Topic
 
-### AI Workflows (29)
+### AI Workflows (30)
 
+- **[How to Build a 3D Model from Scratch Using GPT 6.3 Astra](https://read.886366.xyz/en/articles/gpt-6-3-astra-3d-modeling-guide/)** — *柴郡🔔｜Crypto+AI Plus* (2026-12-28) — A hands-on breakdown of how Chaijun combines eight-view orthographic character sheets, a Hunyuan 3D base mesh (with split GLB components), and the ope…
 - **[70 of our most helpful tips and prompts of 2026](https://read.886366.xyz/en/articles/google-70-tips-prompts-2026/)** — *News from Google* (2026-12-23) — Google's official 2026 year-end roundup: 70 practical tips and prompts spanning Workspace and Chrome Skills, Gemini Live and Agents, learning and Anti…
 - **[Step-by-Step AI Viral Remix & Multi-Platform Matrix Distribution Guide with One Open-Source Tool](https://read.886366.xyz/en/articles/ai-viral-remix-matrix-workflow/)** — *Lonely* (2026-12-17) — A hands-on playbook by Lonely (@Lonely__MH) on using the open-source popost plugin and viral-remix Skill to take a low-follower breakout hit from fram…
 - **[Step-by-Step: Build an HD-2D Pixel Game from Scratch with GPT-6.3 Astra + Nano Banana 3](https://read.886366.xyz/en/articles/build-hd2d-pixel-game-astra/)** — *睿奇Re7* (2026-12-18) — A hands-on tutorial from Ruiqi Re7 (@Re7_AI): build an Octopath Traveler-style HD-2D pixel RPG demo in two days with zero prior experience using GPT-6…
@@ -146,8 +147,9 @@
 - **[I Open-Sourced an HD-2D & 3D Game World-Building Skill So Anyone Can Generate a Great Game Map](https://read.886366.xyz/en/articles/hd2d-world-builder-skill/)** — *睿奇Re7* (2026-12-21) — Return7 open-sourced a complete workflow Skill (`hd2d-world-builder`) that walks through turning a one-line prompt into a full HD-2D / 3D game map—com…
 - **[Step-by-Step Guide: Fully Automating Toutiao Operations with Muse (Full Prompts Included)](https://read.886366.xyz/en/articles/muse-toutiao-automation-guide/)** — *鸭鸭* (2026-12-22) — Yaya (@SilasThorne25) shares a hands-on guide to fully automating Toutiao operations with Muse, a browser-controlling AI assistant—covering account po…
 
-### Digital Business (4)
+### Digital Business (5)
 
+- **[How My One-Person Business Made Over $1M Net Profit (7 Steps to Copy)](https://read.886366.xyz/en/articles/one-person-business-1m-profit/)** — *蛋黄堡* (2026-12-25) — Pascio (@IAmPascio) breaks down how a Notion template built in 4 hours and $200 on day one grew into over $1M in net profit—covering the Skill Flywhee…
 - **[From Billionaire, To Broke](https://read.886366.xyz/en/articles/from-billionaire-to-broke/)** — *Andrew Wilkinson* (2026-12-27) — Tiny co-founder Andrew Wilkinson delivers a candid post-mortem on how he went from a paper billionaire in 2023 to the brink of a cash crunch: rushing …
 - **[3 Things I Learned Building a $500K One-Person Software Business in 1 Year](https://read.886366.xyz/en/articles/500k-one-person-software-business/)** — *Harry* (2026-12-21) — Working full-time as a software engineer while raising young kids, Harry (@yes_iam_harry) built a solo software product to roughly $500K in revenue in…
 - **[A New Blue Ocean for Indie Makers in 2027: Full Breakdown of Douyin Xiaozhan & Zero-Cost User Acquisition](https://read.886366.xyz/en/articles/douyin-xiaozhan-indie-dev-guide/)** — *睿奇Re7* (2026-12-23) — Re7 (@Re7_AI) breaks down Douyin Xiaozhan, Douyin Interest Cards, Bilibili Toy, and Xiaohongshu Mini Tools—from a squishy stress-relief toy that gaine…
