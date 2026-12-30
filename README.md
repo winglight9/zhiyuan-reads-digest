@@ -1,6 +1,6 @@
 # Zhiyuan Reads — Curated AI, Engineering & Strategy Essays
 
-> A living, multilingual reading archive of **134 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
+> A living, multilingual reading archive of **138 deep essays** on frontier AI, agentic software engineering, indie business, and enduring mental models — structured for distraction-free reading with inline terminology notes.
 
 **Read Online (9 Languages):** [English](https://read.886366.xyz/) · [简体中文](https://read.886366.xyz/zh-cn/) · [繁體中文](https://read.886366.xyz/zh-tw/) · [日本語](https://read.886366.xyz/ja/) · [Español](https://read.886366.xyz/es/) · [한국어](https://read.886366.xyz/ko/) · [Português](https://read.886366.xyz/pt-br/) · [Deutsch](https://read.886366.xyz/de/) · [Français](https://read.886366.xyz/fr/) · [RSS](https://read.886366.xyz/rss.xml)
 
@@ -10,6 +10,10 @@
 
 | Date | Essay | Author | Topic | Read |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **[How to build your own family archive with AI](https://read.886366.xyz/en/articles/build-family-archive-with-ai/)** | Atticus White | AI Workflows | [EN](https://read.886366.xyz/en/articles/build-family-archive-with-ai/) · [简中](https://read.886366.xyz/articles/build-family-archive-with-ai/) · [日本語](https://read.886366.xyz/ja/articles/build-family-archive-with-ai/) |
+| 2026-12-29 | **[15 Predictions for AI in 2027](https://read.886366.xyz/en/articles/15-predictions-for-ai-in-2027/)** | Mustafa Suleyman | AI 趋势 | [EN](https://read.886366.xyz/en/articles/15-predictions-for-ai-in-2027/) · [简中](https://read.886366.xyz/articles/15-predictions-for-ai-in-2027/) · [日本語](https://read.886366.xyz/ja/articles/15-predictions-for-ai-in-2027/) |
+| 2026-12-26 | **[2027 Money-Making Collection: 30 Viral X Posts to Feed Directly to AI for Your Plan](https://read.886366.xyz/en/articles/2027-make-money-30-x-posts/)** | PamelaAI·H | AI Workflows | [EN](https://read.886366.xyz/en/articles/2027-make-money-30-x-posts/) · [简中](https://read.886366.xyz/articles/2027-make-money-30-x-posts/) · [日本語](https://read.886366.xyz/ja/articles/2027-make-money-30-x-posts/) |
+| 2026-12-29 | **[Open-Source in 3 Minutes: Becoming a True Upstream Source for ChatGPT Top-Ups](https://read.886366.xyz/en/articles/chatgpt-topup-payment-protocol/)** | 俊哥 Felix | AI Engineering | [EN](https://read.886366.xyz/en/articles/chatgpt-topup-payment-protocol/) · [简中](https://read.886366.xyz/articles/chatgpt-topup-payment-protocol/) · [日本語](https://read.886366.xyz/ja/articles/chatgpt-topup-payment-protocol/) |
 | 2026-12-26 | **[I tried everyone's family tree skills so you don't have to](https://read.886366.xyz/en/articles/ai-family-tree-skills/)** | Nacho Iacovino ⚡ | AI Workflows | [EN](https://read.886366.xyz/en/articles/ai-family-tree-skills/) · [简中](https://read.886366.xyz/articles/ai-family-tree-skills/) · [日本語](https://read.886366.xyz/ja/articles/ai-family-tree-skills/) |
 | 2026-12-23 | **[A Primer on RL-Post-Training for LLMs](https://read.886366.xyz/en/articles/rl-post-training-primer/)** | Gaurav | AI Engineering | [EN](https://read.886366.xyz/en/articles/rl-post-training-primer/) · [简中](https://read.886366.xyz/articles/rl-post-training-primer/) · [日本語](https://read.886366.xyz/ja/articles/rl-post-training-primer/) |
 | 2026-12-28 | **[Building a Knowledge Base from 0 to 100 with WeChat, Antigravity, and Obsidian](https://read.886366.xyz/en/articles/wechat-antigravity-obsidian-knowledge-base/)** | Leaf Yeah! | AI Workflows | [EN](https://read.886366.xyz/en/articles/wechat-antigravity-obsidian-knowledge-base/) · [简中](https://read.886366.xyz/articles/wechat-antigravity-obsidian-knowledge-base/) · [日本語](https://read.886366.xyz/ja/articles/wechat-antigravity-obsidian-knowledge-base/) |
@@ -26,17 +30,15 @@
 | 2026-12-26 | **[AI + Education: Nine Open-Source Building Blocks for Indie Founders](https://read.886366.xyz/en/articles/ai-education-open-source-opportunities/)** | 良子 | AI Business | [EN](https://read.886366.xyz/en/articles/ai-education-open-source-opportunities/) · [简中](https://read.886366.xyz/articles/ai-education-open-source-opportunities/) · [日本語](https://read.886366.xyz/ja/articles/ai-education-open-source-opportunities/) |
 | 2026-12-20 | **[Ways to make money with AI in 2027](https://read.886366.xyz/en/articles/ways-to-make-money-with-ai-2027/)** | me | AI Business | [EN](https://read.886366.xyz/en/articles/ways-to-make-money-with-ai-2027/) · [简中](https://read.886366.xyz/articles/ways-to-make-money-with-ai-2027/) · [日本語](https://read.886366.xyz/ja/articles/ways-to-make-money-with-ai-2027/) |
 | 2026-12-21 | **[3 Things I Learned Building a $500K One-Person Software Business in 1 Year](https://read.886366.xyz/en/articles/500k-one-person-software-business/)** | Harry | Digital Business | [EN](https://read.886366.xyz/en/articles/500k-one-person-software-business/) · [简中](https://read.886366.xyz/articles/500k-one-person-software-business/) · [日本語](https://read.886366.xyz/ja/articles/500k-one-person-software-business/) |
-| 2026-12-21 | **[I Open-Sourced an HD-2D & 3D Game World-Building Skill So Anyone Can Generate a Great Game Map](https://read.886366.xyz/en/articles/hd2d-world-builder-skill/)** | 睿奇Re7 | AI 实操 | [EN](https://read.886366.xyz/en/articles/hd2d-world-builder-skill/) · [简中](https://read.886366.xyz/articles/hd2d-world-builder-skill/) · [日本語](https://read.886366.xyz/ja/articles/hd2d-world-builder-skill/) |
-| 2026-12-22 | **[Step-by-Step Guide: Fully Automating Toutiao Operations with Muse (Full Prompts Included)](https://read.886366.xyz/en/articles/muse-toutiao-automation-guide/)** | 鸭鸭 | AI 实操 | [EN](https://read.886366.xyz/en/articles/muse-toutiao-automation-guide/) · [简中](https://read.886366.xyz/articles/muse-toutiao-automation-guide/) · [日本語](https://read.886366.xyz/ja/articles/muse-toutiao-automation-guide/) |
-| 2026-12-22 | **[Getting the most out of Opus 5.6](https://read.886366.xyz/en/articles/getting-the-most-out-of-opus-5-6/)** | Addy Osmani | AI Engineering | [EN](https://read.886366.xyz/en/articles/getting-the-most-out-of-opus-5-6/) · [简中](https://read.886366.xyz/articles/getting-the-most-out-of-opus-5-6/) · [日本語](https://read.886366.xyz/ja/articles/getting-the-most-out-of-opus-5-6/) |
-| 2026-12-21 | **[Stop Selling Software](https://read.886366.xyz/en/articles/stop-selling-software/)** | Jacob Eiting | AI Business | [EN](https://read.886366.xyz/en/articles/stop-selling-software/) · [简中](https://read.886366.xyz/articles/stop-selling-software/) · [日本語](https://read.886366.xyz/ja/articles/stop-selling-software/) |
 
 ---
 
 ## Browse by Topic
 
-### AI Workflows (33)
+### AI Workflows (35)
 
+- **[How to build your own family archive with AI](https://read.886366.xyz/en/articles/build-family-archive-with-ai/)** — *Atticus White* (2026-12-23) — Atticus White shares a complete AI-powered genealogy prompt and static-site specification—covering free public archive research, evidence grading, ant…
+- **[2027 Money-Making Collection: 30 Viral X Posts to Feed Directly to AI for Your Plan](https://read.886366.xyz/en/articles/2027-make-money-30-x-posts/)** — *PamelaAI·H* (2026-12-26) — PamelaAI·H curates 30 viral 2026 X posts on making money, AI monetization, solo global businesses, side hustles, audience building, investing, and car…
 - **[I tried everyone's family tree skills so you don't have to](https://read.886366.xyz/en/articles/ai-family-tree-skills/)** — *Nacho Iacovino ⚡* (2026-12-26) — Nacho Iacovino walks through how he used multi-agent loops and open-source community genealogy skills to grow his family tree from 80 to 253 people in…
 - **[Building a Knowledge Base from 0 to 100 with WeChat, Antigravity, and Obsidian](https://read.886366.xyz/en/articles/wechat-antigravity-obsidian-knowledge-base/)** — *Leaf Yeah!* (2026-12-28) — Leaf Yeah! walks through building a personal knowledge base from local WeChat chat logs, Antigravity, and Obsidian—from decrypting and redacting data …
 - **[Sharing Our Full-Year AI Short-Video Production Workflow Without Holding Back](https://read.886366.xyz/en/articles/ai-short-video-workflow/)** — *数字生命卡兹克* (2026-12-29) — Digital Life Khazix's team breaks down the AI short-video workflow they spent a full year refining: splitting visuals into talking-head, live-action, …
@@ -71,8 +73,9 @@
 - **[My Golf Account Hit 900K+ Views in 2 Weeks. How I Make Animated Reels with Gemini 4 Neon](https://read.886366.xyz/en/articles/gemini-4-neon-animated-reels/)** — *endy ⋆.𐙚 ̊* (2026-12-02) — Starting from zero followers, zero ad spend, and zero paid animation software, the author details how building a Python + FFmpeg animation engine in G…
 - **[Google AI Ultra: A Complete Hands-On Workflow (Framework, Examples, and Prompts)](https://read.886366.xyz/en/articles/google-ai-ultra-workflow/)** — *言川* (2026-11-29) — Using Gemini as the central planner and reviewer to orchestrate image, music, video, world-generation, and cloud compute tools, this guide shares six …
 
-### AI Engineering (20)
+### AI Engineering (21)
 
+- **[Open-Source in 3 Minutes: Becoming a True Upstream Source for ChatGPT Top-Ups](https://read.886366.xyz/en/articles/chatgpt-topup-payment-protocol/)** — *俊哥 Felix* (2026-12-29) — Felix (Jun-ge) breaks down the full ChatGPT subscription payment orchestration protocol: built on Web Sessions and Stripe Checkout, it spans regional …
 - **[A Primer on RL-Post-Training for LLMs](https://read.886366.xyz/en/articles/rl-post-training-primer/)** — *Gaurav* (2026-12-23) — Gaurav traces five years of RL post-training for LLMs (2022–2026): from RLHF and the four-model PPO setup, offline DPO, and verifiable rewards with cr…
 - **[Getting the most out of Opus 5.6](https://read.886366.xyz/en/articles/getting-the-most-out-of-opus-5-6/)** — *Addy Osmani* (2026-12-22) — A hands-on guide to getting the most out of Opus 5.6: drawn from real benchmarks—a chess engine, container port scheduling, historic building repair b…
 - **[How to fix your entire Local AI setup in 1 hour](https://read.886366.xyz/en/articles/fix-local-ai-setup/)** — *Marco Franzon* (2026-12-06) — Full translation of Marco Franzon's (@mfranz_on) essay: Using Qwen4-35B-A3B running on a 24 GB MacBook Pro M5 as a case study, it uncovers the three r…
@@ -190,6 +193,11 @@
 - **[You Only Need to Get Rich Once: The One-Page Wealth Playbook](https://read.886366.xyz/en/articles/you-only-need-to-get-rich-once/)** — *蛋黄堡（译自 Noah）* (2026-12-10) — Translated by Egg Yolk Burger from Noah's (@antibearthesis) viral essay on wealth: instead of predicting market swings, redefine wealth in "months of …
 - **[How to master the game of money](https://read.886366.xyz/en/articles/master-the-game-of-money/)** — *Noah* (2026-12-08) — Full translation of Noah's in-depth essay: stop trying to forecast the market and start measuring wealth by "how many months you can afford to say no.…
 
+### AI 趋势 (2)
+
+- **[15 Predictions for AI in 2027](https://read.886366.xyz/en/articles/15-predictions-for-ai-in-2027/)** — *Mustafa Suleyman* (2026-12-29) — Mustafa Suleyman lays out 15 predictions for AI in 2027: a 100x leap in compute, recursive self-improvement sparking an intelligence takeoff, the cat-…
+- **[AI 10X acceleration in 2027](https://read.886366.xyz/en/articles/ai-10x-acceleration-2027/)** — *Elad Gil* (2026-12-17) — Elad Gil (@eladgil) maps out the 10X acceleration of AI in 2027—breaking down the understanding and deployment gaps, the valuation divide between expo…
+
 ### AI 学习法 (2)
 
 - **[How I Used AI to Help My Kid Get Better Grades - Only 15 Minutes a Day (9 Prompts)](https://read.886366.xyz/en/articles/ai-tutor-kid-better-grades/)** — *Antonio Margheriti* (2026-12-23) — Antonio Margheriti’s field notes on building a private AI tutor for his son using a $20/month desktop tool—featuring transcribe-first grading, a local…
@@ -212,10 +220,6 @@
 ### AI 安全 (1)
 
 - **[The asymmetry of fire and new physics of cyber](https://read.886366.xyz/en/articles/asymmetry-of-fire-cyber/)** — *Satya Nadella* (2026-12-20) — Microsoft CEO Satya Nadella argues that as AI models lower the barrier to cyberattacks and collapse the window between offense and defense, defenders …
-
-### AI 趋势 (1)
-
-- **[AI 10X acceleration in 2027](https://read.886366.xyz/en/articles/ai-10x-acceleration-2027/)** — *Elad Gil* (2026-12-17) — Elad Gil (@eladgil) maps out the 10X acceleration of AI in 2027—breaking down the understanding and deployment gaps, the valuation divide between expo…
 
 ### 投资方法论 (1)
 
